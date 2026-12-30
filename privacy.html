@@ -55,8 +55,9 @@
         <li><strong>Offline Ambient Audio, Alternate App Icons &amp; Sharing:</strong> Nature sound loops inside Breathing Reset and Focus Timer are synthesized locally via Android <code>AudioTrack</code> with zero internet streaming or microphone permissions. Alternate home screen icons switch standard Android launcher aliases locally on-device. Share Progress and Invite Friends only invoke Android's native share sheet when you tap Share.</li>
       </ul>
 
-      <h2>4. Manual JSON Backup &amp; Restore</h2>
-      <p>Evolia Pro includes a manual JSON backup export and restore tool that uses your device clipboard. You decide whether and where to save or share your exported backup file.</p>
+      <h2>4. Android Auto Backup &amp; Manual <code>.evolia.json</code> Files</h2>
+      <p><strong>Android Auto Backup:</strong> When device backup is turned on in your Android system settings, Android backs up only Evolia's local preferences file (<code>FlutterSharedPreferences.xml</code>) using end-to-end encrypted cloud backup where supported by your device (<code>disableIfNoEncryptionCapabilities="true"</code>) and direct device-to-device transfer. Nirvana Union cannot access these backups.</p>
+      <p><strong>Manual File Backup &amp; Restore:</strong> Evolia Pro also includes a portable <code>.evolia.json</code> backup export and restore tool using Android's Storage Access Framework file picker (no broad storage permission requested) plus clipboard fallback. You decide whether and where to save or share your exported backup file.</p>
 
       <h2>5. Data Retention &amp; Deletion</h2>
       <p>Because your data is stored locally on your device, it remains there until you choose to remove it. You can permanently delete all data anytime via:</p>
