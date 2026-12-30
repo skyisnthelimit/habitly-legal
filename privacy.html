@@ -40,7 +40,7 @@
 
       <h2>1. Data We Do &amp; Do Not Collect</h2>
       <ul>
-        <li><strong>Local App Data (Stored Only on Your Device):</strong> Your habits, paused/vacation flags, routine groups, notes, flexible schedules, check-in logs, streak freezes, daily moods, reflection notes, optional period &amp; cycle tracking logs/symptoms, breathing and focus sessions, XP/levels/challenges, onboarding questionnaire choices, calendar events &amp; occasion icons, to-do lists, goals, achievements, difficulties journal, daily timetable, light/dark &amp; pastel accent theme preferences, and reminder times are stored locally using on-device storage (<code>SharedPreferences</code>).</li>
+        <li><strong>Local App Data (Stored Only on Your Device):</strong> Your habits, paused/vacation flags, routine groups, notes, cute icons &amp; emoji packs, flexible schedules, check-in logs, streak freezes, daily moods, reflection notes &amp; prompt decks, optional period &amp; cycle tracking logs/symptoms, breathing and focus sessions (with offline synthesized ambient sounds), XP/levels/12-level Evolia Buddy decor/sanctuary/challenges/rewards, onboarding questionnaire choices, calendar events &amp; occasion icons, to-do lists, goals, achievements, difficulties journal, daily timetable, light/dark &amp; pastel accent theme preferences, celebration burst &amp; app icon skin choices, and reminder times are stored locally using on-device storage (<code>SharedPreferences</code>).</li>
         <li><strong>No Accounts or Tracking:</strong> Evolia does not require sign-up or login, contains no advertising SDKs, and does <strong>not</strong> upload, sell, rent, or share your personal habit, mood, or journal data with third-party servers.</li>
       </ul>
 
@@ -52,6 +52,7 @@
         <li><strong><code>INTERNET</code> &amp; <code>com.android.vending.BILLING</code>:</strong> Used solely to query product prices, process purchases, and restore Evolia Pro via Google Play.</li>
         <li><strong><code>POST_NOTIFICATIONS</code> (Android 13+):</strong> Requested only if you enable Daily or Per-Habit Reminders.</li>
         <li><strong><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>SCHEDULE_EXACT_ALARM</code>:</strong> Used strictly to keep your local reminder schedule working after your phone restarts. Notification contents are generated and triggered on-device and never leave your phone.</li>
+        <li><strong>Offline Ambient Audio &amp; Alternate App Icons:</strong> Nature sound loops inside Breathing Reset and Focus Timer are synthesized locally via Android <code>AudioTrack</code> with zero internet streaming or microphone permissions. Alternate home screen icons switch standard Android launcher aliases locally on-device.</li>
       </ul>
 
       <h2>4. Manual JSON Backup &amp; Restore</h2>
