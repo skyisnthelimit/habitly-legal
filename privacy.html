@@ -40,24 +40,26 @@
 
       <h2>1. Data We Do &amp; Do Not Collect</h2>
       <ul>
-        <li><strong>Local App Data (Stored Only on Your Device):</strong> Your habits, paused/vacation flags, routine groups, notes, cute icons &amp; emoji packs, flexible schedules, check-in logs, streak freezes, daily moods, reflection notes &amp; prompt decks, optional period &amp; cycle tracking logs/symptoms, breathing and focus sessions (with offline synthesized ambient sounds), XP/levels/12-level Evolia Buddy decor/sanctuary/challenges/18 badges/rewards, invite code &amp; share stats, onboarding questionnaire choices, calendar events &amp; occasion icons, to-do lists, goals, achievements, difficulties journal, daily timetable, light/dark &amp; pastel accent theme preferences, celebration burst &amp; app icon skin choices, and reminder times are stored locally using on-device storage (<code>SharedPreferences</code>).</li>
-        <li><strong>No Accounts or Tracking:</strong> Evolia does not require sign-up or login, never reads your contacts, contains no advertising SDKs, and does <strong>not</strong> upload, sell, rent, or share your personal habit, mood, or journal data with third-party servers.</li>
+        <li><strong>Local App Data (Stored Only on Your Device):</strong> Your habits, paused/vacation flags, routine groups, notes, cute icons &amp; emoji packs, flexible schedules, check-in logs, streak freezes, daily moods, reflection notes &amp; prompt decks, optional period &amp; cycle tracking logs/symptoms, breathing and focus sessions (with offline synthesized ambient sounds), XP/levels/12-level Evolia Buddy decor/sanctuary/challenges/18 badges/rewards, invite code &amp; share stats, onboarding questionnaire choices, calendar events &amp; occasion icons, to-do lists, goals, achievements, difficulties journal, daily timetable, light/dark &amp; pastel accent theme preferences, celebration burst &amp; app icon skin choices, privacy screen shield setting, and reminder times are stored locally using on-device storage (<code>SharedPreferences</code>).</li>
+        <li><strong>Period &amp; Cycle Tracker (Wellness Only):</strong> If you opt in to the Period &amp; Cycle Tracker, all cycle dates, flow levels, and symptom notes remain strictly on your device and are never shared, sold, or used for advertising. Predictions are estimates only and are <strong>not intended to diagnose, treat, prevent, or act as contraception</strong>.</li>
+        <li><strong>No Accounts or Tracking:</strong> Evolia does not require sign-up or login, never reads your contacts, contains no advertising SDKs, and does <strong>not</strong> upload, sell, rent, or share your personal habit, mood, cycle, or journal data with third-party servers.</li>
       </ul>
 
       <h2>2. Third-Party Payment Processor (Google Play Billing)</h2>
       <p>Optional <strong>Evolia Pro</strong> subscriptions (Monthly, Yearly with an eligible 7-day free trial) and the one-time Lifetime unlock are processed exclusively by <strong>Google Play Billing</strong>. We never receive, view, or store your credit/debit card numbers, UPI ID, or bank details. Google processes payment and billing information according to <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>.</p>
 
-      <h2>3. Device Permissions &amp; Notifications</h2>
+      <h2>3. Device Permissions, Reminders &amp; Screen Privacy</h2>
       <ul>
         <li><strong><code>INTERNET</code> &amp; <code>com.android.vending.BILLING</code>:</strong> Used solely to query product prices, process purchases, and restore Evolia Pro via Google Play.</li>
         <li><strong><code>POST_NOTIFICATIONS</code> (Android 13+):</strong> Requested only if you enable Daily or Per-Habit Reminders.</li>
-        <li><strong><code>RECEIVE_BOOT_COMPLETED</code> &amp; <code>SCHEDULE_EXACT_ALARM</code>:</strong> Used strictly to keep your local reminder schedule working after your phone restarts. Notification contents are generated and triggered on-device and never leave your phone.</li>
+        <li><strong><code>RECEIVE_BOOT_COMPLETED</code> &amp; Battery-Friendly Inexact Reminders:</strong> Used strictly to reschedule your local reminders after your phone restarts. Evolia uses battery-friendly inexact reminders (<code>inexactAllowWhileIdle</code>) and does <strong>not</strong> request <code>SCHEDULE_EXACT_ALARM</code>. Notification contents are generated and triggered on-device and never leave your phone.</li>
+        <li><strong>Optional Privacy Screen Shield (<code>FLAG_SECURE</code>):</strong> When toggled on in Settings, Evolia enables Android's <code>FLAG_SECURE</code> window flag to hide app previews in the Recents switcher and block screenshots on-device.</li>
         <li><strong>Offline Ambient Audio, Alternate App Icons &amp; Sharing:</strong> Nature sound loops inside Breathing Reset and Focus Timer are synthesized locally via Android <code>AudioTrack</code> with zero internet streaming or microphone permissions. Alternate home screen icons switch standard Android launcher aliases locally on-device. Share Progress and Invite Friends only invoke Android's native share sheet when you tap Share.</li>
       </ul>
 
-      <h2>4. Android Auto Backup &amp; Manual <code>.evolia.json</code> Files</h2>
+      <h2>4. Android Auto Backup &amp; Free Manual <code>.evolia.json</code> Files</h2>
       <p><strong>Android Auto Backup:</strong> When device backup is turned on in your Android system settings, Android backs up only Evolia's local preferences file (<code>FlutterSharedPreferences.xml</code>) using end-to-end encrypted cloud backup where supported by your device (<code>disableIfNoEncryptionCapabilities="true"</code>) and direct device-to-device transfer. Nirvana Union cannot access these backups.</p>
-      <p><strong>Manual File Backup &amp; Restore:</strong> Evolia Pro also includes a portable <code>.evolia.json</code> backup export and restore tool using Android's Storage Access Framework file picker (no broad storage permission requested) plus clipboard fallback. You decide whether and where to save or share your exported backup file.</p>
+      <p><strong>Manual File Backup &amp; Restore (Free for All Users):</strong> Evolia includes a portable <code>.evolia.json</code> backup export and restore tool free for every user, using Android's Storage Access Framework file picker (no broad storage permission requested) plus clipboard fallback. You decide whether and where to save or share your exported backup file. <em>Automated encrypted Google Drive backup (<code>appDataFolder</code>) is planned as a future optional Evolia Pro feature.</em></p>
 
       <h2>5. Data Retention &amp; Deletion</h2>
       <p>Because your data is stored locally on your device, it remains there until you choose to remove it. You can permanently delete all data anytime via:</p>
@@ -68,7 +70,7 @@
       <p><em>Note: Uninstalling Evolia deletes local data, but does <strong>not</strong> cancel an active Google Play subscription. Cancel subscriptions in Google Play Store → Payments &amp; subscriptions.</em></p>
 
       <h2>6. Your Privacy Rights &amp; Grievance Redressal (India DPDP Act)</h2>
-      <p>Under applicable privacy laws including India's Digital Personal Data Protection (DPDP) Act, you have the right to access, export, correct, and erase your data (all directly available inside Evolia) and to raise privacy concerns or grievances.</p>
+      <p>Under applicable privacy laws including India's Digital Personal Data Protection (DPDP) Act — and in readiness ahead of its <strong>May 13, 2027</strong> enforcement deadline — you have the right to access, export, correct, and erase your data (all directly available inside Evolia) and to raise privacy concerns or grievances.</p>
       <div class="box">
         <strong>Grievance &amp; Privacy Contact:</strong><br>
         Nirvana Union, India<br>
